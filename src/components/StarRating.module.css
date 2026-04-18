@@ -1,0 +1,25 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--amber);
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.sm { font-size: 12px; }
+.md { font-size: 15px; }
+.lg { font-size: 20px; }
+
+.half { opacity: 0.55; }
+
+.value {
+  color: var(--text2);
+  font-size: 0.9em;
+  margin-left: 3px;
+}
+
+.mock {
+  color: var(--text3);
+  font-size: 0.8em;
+}

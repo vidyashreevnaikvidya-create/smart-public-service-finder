@@ -1,0 +1,84 @@
+.popup {
+  font-family: var(--font-body);
+  min-width: 210px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.popupHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.popupEmoji {
+  font-size: 22px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.popupName {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.popupType {
+  font-size: 11px;
+  color: var(--text3);
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+.popupBody {
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.popupRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--text2);
+  line-height: 1.4;
+}
+
+.popupRow span:first-child {
+  font-size: 13px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.favBtn {
+  margin-top: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  font-size: 12px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  width: 100%;
+  text-align: center;
+}
+
+.favBtn:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.favActive {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
